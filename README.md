@@ -18,7 +18,7 @@ The [Varioqub SDK](https://varioqub.ru) module for interacting with [AppMetrica]
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/appmetrica/varioqub-sdk-appmetrica-adapter-ios", from: "1.0.0")
+    .package(url: "https://github.com/appmetrica/varioqub-sdk-appmetrica-adapter-ios", from: "2.0.0")
 ],
 ```
 
@@ -40,7 +40,7 @@ dependencies: [
 
 ```ruby
 target 'YourAppName' do
-    pod 'VarioqubAppMetricaAdapter', '~> 1.0.0'
+    pod 'VarioqubAppMetricaAdapter', '~> 2.0.0'
 end
 ```
 

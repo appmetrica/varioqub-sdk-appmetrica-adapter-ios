@@ -19,7 +19,7 @@ let useRegistry = hasFile(".spm-use-registry") || false
 let useAppMetricaLocal = hasFile(".spm-use-appmetrica-local") || false
 let useVarioqubLocal = hasFile(".spm-use-varioqub-local") || false
 
-let varioqubCurrentVersion: Version = "1.3.0"
+let varioqubCurrentVersion: Version = "2.0.0"
 
 struct ExternalDependency {
     let package: String
@@ -54,7 +54,7 @@ enum AppMetrica {
     private static let dep = ExternalDependency(
         url: "https://github.com/appmetrica/appmetrica-sdk-ios",
         registryId: "spm-external.AppMetrica",
-        version: .upToNextMajor(from: "6.0.0"),
+        version: .upToNextMajor(from: "7.0.0"),
         localPath: useAppMetricaLocal ? "../../appmetrica-sdk/public" : nil,
     )
 

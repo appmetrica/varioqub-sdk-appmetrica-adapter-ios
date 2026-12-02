@@ -1,7 +1,7 @@
 Pod::Spec.new do |s|
 
   s.name = "VarioqubAppMetricaAdapter"
-  s.version = '1.3.0'
+  s.version = '2.0.0'
   s.summary = "Varioqub AppMetrica Adapter"
 
   s.homepage = "https://varioqub.ru"
@@ -29,8 +29,8 @@ Pod::Spec.new do |s|
 
     core.dependency 'Varioqub', "= #{s.version}"
     core.dependency 'SwiftProtobuf', '~> 1.31'
-    core.dependency 'AppMetricaCore', '~> 6.0'
-    core.dependency 'AppMetricaCoreExtension', '~> 6.0'
+    core.dependency 'AppMetricaCore', '~> 7.0'
+    core.dependency 'AppMetricaCoreExtension', '~> 7.0'
   end
 
   s.subspec "ObjC" do |objc|
